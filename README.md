@@ -77,5 +77,6 @@
 - 📧 **Email:** [kiarahoheb](mailto:hello@kiarahoheb.com)
 - 🐦 **Twitter / X:** [@kiarahoheb](https://twitter.com/kiarahoheb)
 - 💼 **LinkedIn:** [Kiara Hoheb](https://www.linkedin.com/in/kiara-hoheb-641157244/)
+- 🌐 **Personal Website:** [Kiara Hoheb](https://www.kiarahoheb.com/)
 
 Thank you for visiting! ✨😊
